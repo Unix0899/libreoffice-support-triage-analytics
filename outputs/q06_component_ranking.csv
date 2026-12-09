@@ -1,0 +1,12 @@
+component,reports,open_reports,unconfirmed,duplicates,fixed,regressions,unconfirmed_pct,duplicate_pct_of_closed,volume_rank
+Writer,1546,807,361,233,217,145,23.4,31.5,1
+Calc,1075,596,286,156,112,89,26.6,32.6,2
+LibreOffice,732,395,228,110,66,25,31.1,32.6,3
+Impress,318,191,83,32,57,39,26.1,25.2,4
+UI,295,154,79,35,72,36,26.8,24.8,5
+Documentation,156,45,7,1,100,1,4.5,0.9,6
+Draw,142,67,26,33,19,12,18.3,44.0,7
+Base,100,43,23,23,16,15,23.0,40.4,8
+Printing and PDF export,81,48,26,10,16,17,32.1,30.3,9
+Installation,68,30,18,9,5,1,26.5,23.7,10
+BASIC,60,40,18,2,8,9,30.0,10.0,11

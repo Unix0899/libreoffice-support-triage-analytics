@@ -1,0 +1,7 @@
+outcome,closed_reports,median_days_upper_bound
+Duplicate,666,1.7
+Not a defect,573,2.1
+Outside scope,56,2.3
+Declined,64,15.3
+Fixed,755,22.7
+Insufficient information,171,212.5

@@ -1,0 +1,41 @@
+original_report,duplicate_reports,components
+169751,15,"Writer,LibreOffice,Linguistic"
+170297,12,"LibreOffice,Calc,Writer,graphics stack"
+126008,10,Writer
+168910,9,"Writer,LibreOffice"
+169339,9,Calc
+169491,7,Writer
+169919,7,"Printing and PDF export,Calc"
+170740,7,"LibreOffice,Writer,UI"
+172956,7,"Writer,Draw"
+173243,7,Calc
+170420,6,Base
+170956,6,Calc
+171343,6,"Writer,LibreOffice,UI"
+173297,6,"LibreOffice,Calc,Localization"
+141578,5,"LibreOffice,Writer,UI"
+166730,5,"LibreOffice,Writer"
+169787,5,Writer
+170746,5,"LibreOffice,UI"
+103036,4,"Writer,UI,LibreOffice"
+151057,4,"Writer,Printing and PDF export,LibreOffice"
+166710,4,"UI,Writer"
+173541,4,Writer
+40917,3,Calc
+76131,3,"Writer,Calc,Installation"
+113603,3,"Writer,UI"
+113605,3,Writer
+126888,3,Calc
+127808,3,Calc
+137440,3,"Draw,Writer"
+138087,3,Writer
+147271,3,Android Viewer
+167343,3,"LibreOffice,Calc,Writer"
+168439,3,Calc
+169697,3,Impress
+171325,3,Writer
+171406,3,"Calc,Writer,LibreOffice"
+171562,3,"Writer,LibreOffice"
+172045,3,Draw
+173855,3,"UI,Calc,Writer"
+174329,3,LibreOffice

@@ -1,0 +1,98 @@
+[
+ {
+  "id": 126008,
+  "component": "Writer",
+  "created": "2019-06-19",
+  "status": "NEW",
+  "resolution": "",
+  "summary": "TABLES STYLES: Inserting or removing a row/column changes entire table's formatting (see comment 180)"
+ },
+ {
+  "id": 168910,
+  "component": "Writer",
+  "created": "2025-10-16",
+  "status": "VERIFIED",
+  "resolution": "FIXED",
+  "summary": "White lines across the image when scrolling"
+ },
+ {
+  "id": 169339,
+  "component": "Calc",
+  "created": "2025-11-08",
+  "status": "RESOLVED",
+  "resolution": "NOTOURBUG",
+  "summary": "Drag to autofill jumps and returns to the top cells (gtk3 on Wayland)"
+ },
+ {
+  "id": 169491,
+  "component": "Writer",
+  "created": "2025-11-17",
+  "status": "RESOLVED",
+  "resolution": "FIXED",
+  "summary": "[26.2] Character Scale Width does not work"
+ },
+ {
+  "id": 169751,
+  "component": "Documentation",
+  "created": "2025-11-30",
+  "status": "RESOLVED",
+  "resolution": "NOTABUG",
+  "summary": "Tab disappears after indenting and pressing Enter"
+ },
+ {
+  "id": 169919,
+  "component": "Printing and PDF export",
+  "created": "2025-12-10",
+  "status": "RESOLVED",
+  "resolution": "FIXED",
+  "summary": "[26.2] Named hyperlinks don't work when exporting to PDF"
+ },
+ {
+  "id": 170297,
+  "component": "Writer",
+  "created": "2026-01-11",
+  "status": "VERIFIED",
+  "resolution": "FIXED",
+  "summary": "Semaphore file not deleted at close of a document on a network drive (computer or NAS)"
+ },
+ {
+  "id": 170420,
+  "component": "Base",
+  "created": "2026-01-21",
+  "status": "RESOLVED",
+  "resolution": "FIXED",
+  "summary": "LibreOffice Base hangs if I convert a text box to a list box in a form."
+ },
+ {
+  "id": 170740,
+  "component": "LibreOffice",
+  "created": "2026-02-12",
+  "status": "RESOLVED",
+  "resolution": "FIXED",
+  "summary": "LibreOffice crashing when tiling with option key and drag on MacOS"
+ },
+ {
+  "id": 170956,
+  "component": "Calc",
+  "created": "2026-02-22",
+  "status": "NEW",
+  "resolution": "",
+  "summary": "View 'Page Break' is shifted (for some non-English languages)"
+ },
+ {
+  "id": 172956,
+  "component": "Writer",
+  "created": "2026-07-30",
+  "status": "VERIFIED",
+  "resolution": "FIXED",
+  "summary": "Other paragraph styles except the current one, from text, can not be selected and edited using sidebar (only gtk3 bug)"
+ },
+ {
+  "id": 173243,
+  "component": "Calc",
+  "created": "2026-08-23",
+  "status": "VERIFIED",
+  "resolution": "FIXED",
+  "summary": "Crash when creating pivot with 2 data fields"
+ }
+]
